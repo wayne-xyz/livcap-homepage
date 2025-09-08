@@ -159,6 +159,32 @@
   .animate-fade-in-delayed {
     animation: fade-in 0.3s ease-out 0.8s both;
   }
+  
+  @keyframes scroll {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(calc(-32rem * 3 - 1.5rem * 2)); /* width of 3 cards + 2 gaps */
+    }
+  }
+  
+  .animate-scroll {
+    animation: scroll 45s linear infinite;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .animate-scroll {
+      animation: scroll 40s linear infinite;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .animate-scroll {
+      animation: scroll 35s linear infinite;
+    }
+  }
 }
 
 body {

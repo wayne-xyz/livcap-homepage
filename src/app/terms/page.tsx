@@ -4,7 +4,7 @@ import React from 'react';
 import { ArrowLeft } from 'lucide-react';
 import Link from 'next/link';
 import { Navigation } from '@/components/navigation';
-import { Footer } from '@/components/footer';
+import { Github } from 'lucide-react';
 
 export default function Terms() {
   return (
@@ -172,7 +172,21 @@ export default function Terms() {
         </div>
       </div>
       
-      <Footer />
+      {/* Simple Footer Row */}
+      <footer className="py-4 px-6 sm:px-8 border-t border-border/20">
+        <div className="max-w-6xl mx-auto">
+          <div className="flex flex-wrap justify-center items-center gap-4 sm:gap-6 text-sm text-muted-foreground">
+            <Link href="/privacy" className="hover:text-foreground transition-colors">Privacy Policy</Link>
+            <Link href="/terms" className="hover:text-foreground transition-colors">Terms of Service</Link>
+            <Link href="/faq" className="hover:text-foreground transition-colors">FAQ</Link>
+            <a href="https://github.com/wayne-xyz/Livcap" className="hover:text-foreground transition-colors flex items-center">
+              <Github className="w-4 h-4 mr-1" />
+              GitHub
+            </a>
+            <span>© 2025 <a href="https://www.waynej.me/" className="hover:text-foreground transition-colors">Wayne-xyz</a></span>
+          </div>
+        </div>
+      </footer>
     </div>
   );
 }
